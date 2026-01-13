@@ -1,0 +1,85 @@
+/* Contact section */
+.contact {
+  background: #0f0f0f;
+  min-height: 100vh;
+  padding: 5rem 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh
+}
+
+/* Container */
+.contact-container {
+  width: 100%;
+  max-width: 700px;
+}
+
+.contact-container h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2.5rem;
+  color: #00bfff;
+}
+
+/* Form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Each field */
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  color: #ddd;
+  margin-bottom: 0.5rem;
+}
+
+.form-group input,
+.form-group textarea {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  color: #fff;
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #00bfff;
+  box-shadow: 0 0 0 2px rgba(0, 191, 255, 0.15);
+}
+
+/* Button */
+.form-button {
+  display: flex;
+  justify-content: center;
+}
+
+.form-button button {
+  background: #00bfff;
+  color: black;
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.form-button button:hover {
+  background: #009acd;
+  transform: translateY(-2px);
+}
+
+.form-button button:active {
+  transform: scale(0.96);
+}

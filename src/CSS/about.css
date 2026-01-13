@@ -1,0 +1,87 @@
+.about {
+  background: #0f0f0f;
+  color: white;
+  padding: 5rem 2rem;
+  min-height: 60vh
+}
+
+/* Intro */
+.about-intro {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.about-intro h3 {
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #ddd;
+}
+
+.about-intro span {
+  color: #00bfff;
+  font-weight: 600;
+}
+
+.about-intro em {
+  color: #7aa2ff;
+}
+
+/* Two cards layout */
+.about-cards {
+  max-width: 1000px;
+  margin: 4rem auto 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.about-card {
+  background: #1a1a1a;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-6px);
+}
+
+.about-card h2 {
+  color: #00bfff;
+  margin-bottom: 1rem;
+}
+
+.about-card p {
+  color: #aaa;
+  line-height: 1.6;
+}
+
+/* Social links */
+.about-social {
+  margin-top: 3rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.about-social a {
+  color: #00bfff;
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s ease;
+}
+
+.about-social a:hover {
+  border-bottom: 2px solid #00bfff;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .about-cards {
+    grid-template-columns: 1fr;
+  }
+}
